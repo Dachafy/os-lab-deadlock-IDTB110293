@@ -13,3 +13,13 @@
 
 #Exercise 4:
 ![p6](p6.png)
+
+#Exercise 5:
+![p7](p7.png)
+![p8](p8.png)
+
+#Exercise 6:
+![p9](p9.png)
+
+#Exercise 7:
+![p10](p10.png)
